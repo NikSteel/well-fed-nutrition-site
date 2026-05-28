@@ -1,24 +1,15 @@
 "use client"
 
-import { ChakraProvider, createSystem, defaultConfig, defineConfig } from "@chakra-ui/react"
+import { ChakraProvider, defaultSystem } from "@chakra-ui/react"
 import {
   ColorModeProvider,
   type ColorModeProviderProps,
 } from "./color-mode"
 
-export function Provider(props: ColorModeProviderProps) {  
-  const config = defineConfig({
-    theme: {
-      tokens: {
-        colors: {},
-      },
-    },
-  })
-
-  const system = createSystem(defaultConfig, config)
+export function Provider(props: ColorModeProviderProps) {
   return (
-    <ChakraProvider value={system}>
-      <ColorModeProvider {...props} />
+    <ChakraProvider value={defaultSystem}>
+      <ColorModeProvider defaultTheme="system" enableSystem={true} {...props} />
     </ChakraProvider>
   )
 }
