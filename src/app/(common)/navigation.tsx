@@ -17,7 +17,6 @@ import { GiHamburgerMenu } from "react-icons/gi";
 import { MdClose, MdExpandMore } from "react-icons/md";
 import { useState } from "react";
 import { _navItems, HEADER_ALWAYS_SHOW_TOP, HEADER_HEIGHT } from "@/data/navigation";
-import { ColorModeButton } from "@/components/ui/color-mode";
 import useScrollY from "@/components/useScrollY";
 import NextLink from "next/link";
 
@@ -62,7 +61,7 @@ export default function Navigation({...boxProps}: NavigationProps) {
       >
         <ChakraLink asChild _focus={{outline: "none"}}>
           <NextLink href="/" onClick={handleMobileClick}>
-            <Image src="/logos/logo-slim.webp" alt="Home" height="40px" />
+            <Image src="/logos/logo-cropped.png" alt="Home" height="40px" />
           </NextLink>
         </ChakraLink>
 
@@ -115,7 +114,6 @@ export default function Navigation({...boxProps}: NavigationProps) {
               )}
             </Box>
           ))}
-          <ColorModeButton />
         </Stack>
 
         {/* Mobile Menu Button */}
@@ -190,7 +188,6 @@ export default function Navigation({...boxProps}: NavigationProps) {
               )}
             </Box>
           ))}
-          <ColorModeButton />
         </Stack>
       )}
     </Box>

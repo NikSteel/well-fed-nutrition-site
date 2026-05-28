@@ -9,7 +9,7 @@ import {
 export function Provider(props: ColorModeProviderProps) {
   return (
     <ChakraProvider value={defaultSystem}>
-      <ColorModeProvider defaultTheme="system" enableSystem={true} {...props} />
+      <ColorModeProvider defaultTheme="light" enableSystem={false} {...props} />
     </ChakraProvider>
   )
 }
