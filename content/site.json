@@ -1,0 +1,21 @@
+{
+  "title": "Well Fed Nutrition",
+  "description": "Holistic nutrition coaching, recipes and evidence-informed guidance from Alexandra Steel, RHNP.",
+  "url": "https://wellfednutrition.ca",
+  "logo": "/images/uploads/2025/12/cropped-web-logo-4.jpg",
+  "email": "wellfedyqg@gmail.com",
+  "contactFormAction": "",
+  "nav": [
+    { "label": "Meet Alexandra", "href": "/about/" },
+    { "label": "Services & Pricing", "href": "/a-homepage-section/" },
+    { "label": "Blog & Recipes", "href": "/blog/" },
+    { "label": "The Well Fed Cookbook", "href": "/coming-soon/" },
+    { "label": "Contact", "href": "/contact/" }
+  ],
+  "social": [
+    { "label": "Facebook", "href": "https://www.facebook.com/wellfednutritioncoach" },
+    { "label": "Instagram", "href": "https://www.instagram.com/alexandra.lucier" },
+    { "label": "Substack", "href": "https://substack.com/@wellfednutrition" }
+  ],
+  "postsPerPage": 10
+}

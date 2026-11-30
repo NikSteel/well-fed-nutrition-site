@@ -1,50 +1,41 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
-import { Provider } from "@/components/ui/provider"
-import Navigation from "./(common)/navigation";
-import type { Viewport } from 'next'
-import { BASE_URL } from "./sitemap";
- 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
+import type { ReactNode } from "react";
+import { Fraunces, Figtree } from "next/font/google";
+import { Provider } from "@/components/Provider";
+import { SiteHeader } from "@/components/SiteHeader";
+import { SiteFooter } from "@/components/SiteFooter";
+import { site } from "@/lib/content";
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+const heading = Fraunces({ subsets: ["latin"], variable: "--font-heading", display: "swap" });
+const body = Figtree({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Well Fed Nutrition",
-  description: "Well Fed Nutrition with Alexandra Steel, RHNP",
-  openGraph: {
-    url: BASE_URL,
-    type: "website",
-    title: "Well Fed Nutrition",
-    description: "Well Fed Nutrition with Alexandra Steel, RHNP",
-    images: `${BASE_URL}/images/home.webp`,
-  }
+  metadataBase: new URL(site.url),
+  title: { default: site.title, template: `%s | ${site.title}` },
+  description: site.description,
+  openGraph: { siteName: site.title, type: "website", locale: "en_CA" },
+  alternates: { types: { "application/rss+xml": "/feed.xml" } },
+  icons: site.logo ? { icon: site.logo } : undefined,
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html suppressHydrationWarning lang="en">
-      <body  className={`${geistSans.variable} ${geistMono.variable}`}>
+    <html lang="en-CA" className={`${heading.variable} ${body.variable}`} suppressHydrationWarning>
+      <body>
         <Provider>
-          <Navigation />
-          {children}
+          <SiteHeader title={site.title} logo={site.logo} nav={site.nav} />
+          <main id="content" style={{ minHeight: "60vh" }}>
+            {children}
+          </main>
+          <SiteFooter
+            title={site.title}
+            description={site.description}
+            email={site.email}
+            nav={site.nav}
+            social={site.social}
+          />
         </Provider>
       </body>
     </html>
   );
-}
-
-export const viewport: Viewport = {
-  viewportFit: 'cover'
 }

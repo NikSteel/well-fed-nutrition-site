@@ -1,0 +1,181 @@
+# Pages CMS configuration: https://pagescms.org/docs/configuration/
+# Every save in Pages CMS is a commit to main, which triggers the GitHub Pages deploy.
+
+media:
+  input: public/images/uploads
+  output: /images/uploads
+
+content:
+  - name: posts
+    label: Blog & Recipes
+    type: collection
+    path: content/posts
+    # The filename sets the URL: 2025-08-28-my-post.md -> /2025/08/28/my-post/
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, draft]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Publish date
+        type: date
+        required: true
+      - name: excerpt
+        label: Excerpt
+        description: Short summary shown on cards and in search results.
+        type: text
+      - name: image
+        label: Featured image
+        type: image
+      - name: draft
+        label: Draft (hide from site)
+        type: boolean
+      - name: body
+        label: Post
+        type: rich-text
+
+  - name: pages
+    label: Pages
+    type: collection
+    path: content/pages
+    # The filename is the URL: about.md -> /about/  (contact.md also shows the contact form)
+    filename: "{primary}.md"
+    view:
+      fields: [title, hidden]
+      primary: title
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: description
+        label: Description (for search results)
+        type: text
+      - name: image
+        label: Header image
+        type: image
+      - name: hidden
+        label: Hidden (not in sitemap or search engines)
+        type: boolean
+      - name: draft
+        label: Draft (hide from site)
+        type: boolean
+      - name: body
+        label: Content
+        type: rich-text
+
+  - name: home
+    label: Homepage
+    type: file
+    path: content/home.json
+    format: json
+    fields:
+      - name: hero
+        label: Top banner
+        type: object
+        fields:
+          - { name: eyebrow, label: Small heading, type: string }
+          - { name: title, label: Headline, type: string }
+          - { name: text, label: Text, type: text }
+          - { name: image, label: Image, type: image }
+          - name: primaryCta
+            label: Main button
+            type: object
+            fields:
+              - { name: label, type: string }
+              - { name: href, label: Link, type: string }
+          - name: secondaryCta
+            label: Second button
+            type: object
+            fields:
+              - { name: label, type: string }
+              - { name: href, label: Link, type: string }
+      - name: services
+        label: Featured services
+        type: object
+        list: true
+        fields:
+          - { name: title, type: string }
+          - { name: price, type: string }
+          - { name: description, type: text }
+      - name: intro
+        label: About section
+        type: object
+        fields:
+          - { name: title, type: string }
+          - { name: text, type: text }
+          - { name: image, type: image }
+          - name: link
+            type: object
+            fields:
+              - { name: label, type: string }
+              - { name: href, label: Link, type: string }
+      - name: testimonials
+        label: Testimonials
+        type: object
+        list: true
+        fields:
+          - { name: name, type: string }
+          - { name: quote, type: text }
+      - name: cookbook
+        label: Cookbook promo
+        type: object
+        fields:
+          - { name: title, type: string }
+          - { name: text, type: text }
+          - { name: image, type: image }
+          - name: link
+            type: object
+            fields:
+              - { name: label, type: string }
+              - { name: href, label: Link, type: string }
+      - name: newsletter
+        label: Substack promo
+        type: object
+        fields:
+          - { name: title, type: string }
+          - { name: text, type: text }
+          - name: link
+            type: object
+            fields:
+              - { name: label, type: string }
+              - { name: href, label: Link, type: string }
+
+  - name: site
+    label: Site settings
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - { name: title, label: Site name, type: string }
+      - { name: description, label: Site description, type: text }
+      - { name: url, label: Site URL, type: string }
+      - { name: logo, label: Logo, type: image }
+      - { name: email, label: Contact email, type: string }
+      - name: contactFormAction
+        label: Contact form endpoint
+        description: e.g. https://formspree.io/f/abcdwxyz. Leave empty to show an email button instead.
+        type: string
+      - name: nav
+        label: Menu
+        type: object
+        list: true
+        fields:
+          - { name: label, type: string }
+          - { name: href, label: Link, type: string }
+      - name: social
+        label: Social links
+        type: object
+        list: true
+        fields:
+          - { name: label, type: string }
+          - { name: href, label: Link, type: string }
+      - { name: postsPerPage, label: Posts per blog page, type: number }

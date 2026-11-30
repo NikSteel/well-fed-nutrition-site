@@ -1,13 +1,11 @@
-import type { MetadataRoute } from 'next'
-import { BASE_URL } from './sitemap'
+import type { MetadataRoute } from "next";
+import { absoluteUrl } from "@/lib/content";
+
 export const dynamic = "force-static";
- 
+
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: {
-      userAgent: '*',
-      allow: '/',
-    },
-    sitemap: `${BASE_URL}/sitemap.xml`,
-  }
+    rules: [{ userAgent: "*", allow: "/" }],
+    sitemap: absoluteUrl("/sitemap.xml"),
+  };
 }
