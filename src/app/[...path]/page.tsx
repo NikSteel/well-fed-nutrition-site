@@ -37,7 +37,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: page.title,
       description: page.description,
       alternates: { canonical: page.href },
-      robots: page.hidden ? { index: false, follow: true } : undefined,
+      // Omit the key when unused: an undefined value would override the site-wide setting.
+      ...(page.hidden && !site.blockIndexing ? { robots: { index: false, follow: true } } : {}),
       openGraph: { title: page.title, images: page.image ? [page.image] : undefined },
     };
   }

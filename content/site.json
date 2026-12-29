@@ -1,10 +1,11 @@
 {
   "title": "Well Fed Nutrition",
   "description": "One-on-one coaching, functional lab testing, individualized wellness plans, cooking classes and more.",
-  "url": "https://wellfednutrition.ca",
+  "url": "https://wellfedtest.niksteel.com",
   "logo": "/images/uploads/2025/12/cropped-web-logo-4.jpg",
   "email": "wellfedyqg@gmail.com",
-  "contactFormAction": "",
+  "contactFormAction": "https://formspree.io/f/mgaydllz",
+  "blockIndexing": true,
   "nav": [
     { "label": "About", "href": "/about/" },
     { "label": "Services & Pricing", "href": "/a-homepage-section/" },

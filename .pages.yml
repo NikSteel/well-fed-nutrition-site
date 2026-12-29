@@ -177,6 +177,10 @@ content:
         label: Contact form endpoint
         description: e.g. https://formspree.io/f/abcdwxyz. Leave empty to show an email button instead.
         type: string
+      - name: blockIndexing
+        label: Hide from search engines
+        description: Keep on for the test site. Turn off when launching on the real domain.
+        type: boolean
       - name: nav
         label: Menu
         type: object

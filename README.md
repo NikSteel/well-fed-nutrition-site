@@ -100,7 +100,7 @@ In the repo, go to **Settings → Pages → Build and deployment → Source: Git
 
 ## 3. Point the domain
 
-`public/CNAME` already contains `wellfednutrition.ca`.
+`public/CNAME` and the **Site URL** in `content/site.json` are currently set to the test domain, `wellfedtest.niksteel.com`. To launch on the real domain, change both (and the root `CNAME`) to `wellfednutrition.ca`, turn off **Hide from search engines** (`blockIndexing` in `content/site.json`), then:
 
 1. In **Settings → Pages**, enter `wellfednutrition.ca` as the custom domain.
 2. At the domain registrar, replace the WordPress host records:

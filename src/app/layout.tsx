@@ -15,6 +15,8 @@ export const metadata: Metadata = {
   description: site.description,
   openGraph: { siteName: site.title, type: "website", locale: "en_CA" },
   alternates: { types: { "application/rss+xml": "/feed.xml" } },
+  // Crawling stays allowed in robots.txt so search engines can see this tag.
+  robots: site.blockIndexing ? { index: false, follow: false } : undefined,
   icons: site.logo ? { icon: site.logo } : undefined,
 };
 
