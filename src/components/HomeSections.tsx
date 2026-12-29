@@ -20,7 +20,7 @@ import { PostCard, type PostSummary } from "./PostCard";
 
 type L = { label: string; href: string };
 
-function CtaLink({ link, variant = "solid", palette = "clay" }: { link: L; variant?: "solid" | "outline" | "ghost"; palette?: string }) {
+function CtaLink({ link, variant = "solid", palette = "gold" }: { link: L; variant?: "solid" | "outline" | "ghost"; palette?: string }) {
   const external = /^https?:\/\//.test(link.href);
   return (
     <Button asChild colorPalette={palette} variant={variant} rounded="full" size="lg">
@@ -39,7 +39,7 @@ function SectionHeading({ eyebrow, title, align = "start" }: { eyebrow?: string;
   return (
     <Stack gap="2" textAlign={align} align={align === "center" ? "center" : "flex-start"} mb="10">
       {eyebrow ? (
-        <Text fontSize="sm" fontWeight="600" color="clay.700" textTransform="uppercase" letterSpacing="0.1em">
+        <Text fontSize="sm" fontWeight="600" color="gold.700" textTransform="uppercase" letterSpacing="0.1em">
           {eyebrow}
         </Text>
       ) : null}
@@ -56,7 +56,7 @@ export function Hero({ hero }: { hero: Home["hero"] }) {
       <Container maxW="6xl" py={{ base: "12", md: "20" }}>
         <Grid templateColumns={{ base: "1fr", md: "1.1fr 1fr" }} gap={{ base: "10", md: "14" }} alignItems="center">
           <Stack gap="6">
-            <Text fontSize="sm" fontWeight="600" color="clay.700" textTransform="uppercase" letterSpacing="0.1em">
+            <Text fontSize="sm" fontWeight="600" color="gold.700" textTransform="uppercase" letterSpacing="0.1em">
               {hero.eyebrow}
             </Text>
             <Heading
@@ -161,7 +161,7 @@ export function Services({ services, link }: { services: Home["services"]; link?
         <SimpleGrid columns={{ base: 1, md: 3 }} gap="6">
           {services.map((s) => (
             <Stack key={s.title} bg="white" p="7" rounded="2xl" borderWidth="1px" borderColor="sage.100" gap="3">
-              <Badge alignSelf="flex-start" colorPalette="clay" variant="subtle" rounded="full" px="3">
+              <Badge alignSelf="flex-start" colorPalette="gold" variant="subtle" rounded="full" px="3">
                 {s.price}
               </Badge>
               <Heading as="h3" fontFamily="heading" fontWeight="500" fontSize="2xl" color="sage.900">
@@ -205,13 +205,13 @@ export function Testimonials({ items }: { items: Home["testimonials"] }) {
   return (
     <Box bg="sage.800" color="white">
       <Container maxW="6xl" py={{ base: "14", md: "20" }}>
-        <Text textAlign="center" fontSize="sm" fontWeight="600" color="clay.200" textTransform="uppercase" letterSpacing="0.1em" mb="10">
+        <Text textAlign="center" fontSize="sm" fontWeight="600" color="gold.200" textTransform="uppercase" letterSpacing="0.1em" mb="10">
           Kind words from clients
         </Text>
         <SimpleGrid columns={{ base: 1, md: items.length >= 3 ? 3 : items.length }} gap="8">
           {items.map((t) => (
             <Stack as="figure" key={t.name} gap="4">
-              <Text fontFamily="heading" fontSize="5xl" lineHeight="0.5" color="clay.300" aria-hidden="true">
+              <Text fontFamily="heading" fontSize="5xl" lineHeight="0.5" color="gold.300" aria-hidden="true">
                 “
               </Text>
               <Text as="blockquote" fontSize="lg" lineHeight="1.6" color="sage.50">
@@ -232,12 +232,12 @@ export function Promos({ cookbook, newsletter }: { cookbook: Home["cookbook"]; n
   return (
     <Container maxW="6xl" py={{ base: "14", md: "20" }}>
       <SimpleGrid columns={{ base: 1, md: 2 }} gap="6">
-        <Flex bg="clay.50" rounded="3xl" p={{ base: "7", md: "10" }} gap="6" align="center" direction={{ base: "column", sm: "row" }}>
+        <Flex bg="gold.50" rounded="3xl" p={{ base: "7", md: "10" }} gap="6" align="center" direction={{ base: "column", sm: "row" }}>
           {cookbook.image ? (
             <Image src={cookbook.image} alt={`${cookbook.title} cover`} w="140px" rounded="md" shadow="lg" transform="rotate(-3deg)" flexShrink={0} />
           ) : null}
           <Stack gap="3">
-            <Heading as="h2" fontFamily="heading" fontWeight="500" fontSize="2xl" color="clay.900">
+            <Heading as="h2" fontFamily="heading" fontWeight="500" fontSize="2xl" color="gold.900">
               {cookbook.title}
             </Heading>
             <Text color="inkMuted">{cookbook.text}</Text>

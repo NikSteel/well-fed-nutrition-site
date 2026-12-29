@@ -104,7 +104,7 @@ export function SiteHeader({ title, logo, nav }: Props) {
               );
             })}
             {contact ? (
-              <Button asChild colorPalette="clay" size="sm" rounded="full" ms="2">
+              <Button asChild colorPalette="gold" size="sm" rounded="full" ms="2">
                 <NextLink href={contact.href}>Book a call</NextLink>
               </Button>
             ) : null}

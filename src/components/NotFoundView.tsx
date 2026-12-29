@@ -13,7 +13,7 @@ export function NotFoundView() {
         This page may have moved when the site was rebuilt. Try the blog or head back home.
       </Text>
       <HStack justify="center" gap="3">
-        <Button asChild colorPalette="clay" rounded="full">
+        <Button asChild colorPalette="gold" rounded="full">
           <NextLink href="/">Home</NextLink>
         </Button>
         <Button asChild variant="outline" colorPalette="sage" rounded="full">

@@ -5,7 +5,7 @@ const nextConfig = {
   // Matches WordPress URLs like /about/ and /2025/08/28/slug/
   trailingSlash: true,
   images: { unoptimized: true },
-  // Chakra's style-prop types are strict about custom tokens (sage/clay/oat).
+  // Chakra's style-prop types are strict about custom tokens (sage/gold/oat).
   // Type errors shouldn't block a content deploy; run `npm run typecheck` locally instead.
   typescript: { ignoreBuildErrors: true },
   eslint: { ignoreDuringBuilds: true },

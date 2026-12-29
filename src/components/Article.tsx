@@ -23,7 +23,7 @@ export function PostArticle({
     <>
       <Container as="article" maxW="3xl" py={{ base: "10", md: "16" }}>
         <Stack gap="4" mb="10" textAlign="center" align="center">
-          <Text fontSize="sm" fontWeight="600" color="clay.700" textTransform="uppercase" letterSpacing="0.1em">
+          <Text fontSize="sm" fontWeight="600" color="gold.700" textTransform="uppercase" letterSpacing="0.1em">
             {dateLabel}
           </Text>
           <Heading
@@ -43,7 +43,7 @@ export function PostArticle({
         <Separator my="12" borderColor="oat.300" />
         <Stack direction={{ base: "column", sm: "row" }} gap="4" justify="space-between" align={{ sm: "center" }}>
           <Text color="inkMuted">Want help putting this into practice?</Text>
-          <Button asChild colorPalette="clay" rounded="full">
+          <Button asChild colorPalette="gold" rounded="full">
             <NextLink href="/contact/">Book a free discovery call</NextLink>
           </Button>
         </Stack>

@@ -24,7 +24,7 @@ export function ContactForm({ action, email }: { action?: string; email?: string
           within 48 hours.
         </Text>
         {email ? (
-          <Button asChild colorPalette="clay" rounded="full">
+          <Button asChild colorPalette="gold" rounded="full">
             <a href={`mailto:${email}?subject=Appointment%20request`}>Email {email}</a>
           </Button>
         ) : null}
@@ -101,7 +101,7 @@ export function ContactForm({ action, email }: { action?: string; email?: string
                 {email ? `You can email ${email} directly.` : "Please try again."}
               </Text>
             ) : null}
-            <Button type="submit" colorPalette="clay" rounded="full" alignSelf="flex-start" loading={status === "sending"}>
+            <Button type="submit" colorPalette="gold" rounded="full" alignSelf="flex-start" loading={status === "sending"}>
               Send request
             </Button>
           </Stack>

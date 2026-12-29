@@ -1,9 +1,9 @@
 import { createSystem, defaultConfig, defineConfig } from "@chakra-ui/react";
 
 /**
- * Well Fed palette: sage greens, warm clay accents, oat/cream backgrounds.
+ * Well Fed palette: sage greens, sunflower gold accents, oat/cream backgrounds.
  * Each custom palette defines the semantic tokens Chakra v3 needs for
- * `colorPalette="sage"` / `colorPalette="clay"` to work on any component.
+ * `colorPalette="sage"` / `colorPalette="gold"` to work on any component.
  */
 const config = defineConfig({
   theme: {
@@ -22,18 +22,18 @@ const config = defineConfig({
           900: { value: "#243422" },
           950: { value: "#141d13" },
         },
-        clay: {
-          50: { value: "#fcf4ef" },
-          100: { value: "#f8e4d8" },
-          200: { value: "#f0c6ad" },
-          300: { value: "#e6a17d" },
-          400: { value: "#d97f55" },
-          500: { value: "#c8653b" },
-          600: { value: "#a9502e" },
-          700: { value: "#873f27" },
-          800: { value: "#6b3423" },
-          900: { value: "#572c1f" },
-          950: { value: "#30150d" },
+        gold: {
+          50: { value: "#fdf8e8" },
+          100: { value: "#faedc4" },
+          200: { value: "#f4dc92" },
+          300: { value: "#ecc75f" },
+          400: { value: "#e5b035" },
+          500: { value: "#c08d1c" },
+          600: { value: "#957015" },
+          700: { value: "#6f5413" },
+          800: { value: "#584313" },
+          900: { value: "#483712" },
+          950: { value: "#291e07" },
         },
         oat: {
           50: { value: "#fdfbf7" },
@@ -58,14 +58,14 @@ const config = defineConfig({
           emphasized: { value: "{colors.sage.200}" },
           focusRing: { value: "{colors.sage.500}" },
         },
-        clay: {
-          solid: { value: "{colors.clay.600}" },
-          contrast: { value: "white" },
-          fg: { value: "{colors.clay.700}" },
-          muted: { value: "{colors.clay.100}" },
-          subtle: { value: "{colors.clay.50}" },
-          emphasized: { value: "{colors.clay.200}" },
-          focusRing: { value: "{colors.clay.500}" },
+        gold: {
+          solid: { value: "{colors.gold.400}" },
+          contrast: { value: "#33260a" },
+          fg: { value: "{colors.gold.700}" },
+          muted: { value: "{colors.gold.100}" },
+          subtle: { value: "{colors.gold.50}" },
+          emphasized: { value: "{colors.gold.200}" },
+          focusRing: { value: "{colors.gold.600}" },
         },
         ink: { value: "#2a2a26" },
         inkMuted: { value: "#5c5b54" },

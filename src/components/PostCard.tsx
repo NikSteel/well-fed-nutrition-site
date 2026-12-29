@@ -29,11 +29,11 @@ export function PostCard({ post }: { post: PostSummary }) {
         {post.image ? (
           <Image src={post.image} alt="" objectFit="cover" loading="lazy" />
         ) : (
-          <Box bgGradient="to-br" gradientFrom="sage.100" gradientTo="clay.100" />
+          <Box bgGradient="to-br" gradientFrom="sage.100" gradientTo="gold.100" />
         )}
       </AspectRatio>
       <Stack gap="2" p="5" flex="1">
-        <Text fontSize="xs" color="clay.700" fontWeight="600" textTransform="uppercase" letterSpacing="0.08em">
+        <Text fontSize="xs" color="gold.700" fontWeight="600" textTransform="uppercase" letterSpacing="0.08em">
           {post.dateLabel}
         </Text>
         <LinkOverlay asChild>
