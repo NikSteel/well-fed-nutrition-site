@@ -1,10 +1,10 @@
 {
   "hero": {
-    "eyebrow": "Holistic nutrition coaching with Alexandra Steel, RHNP",
+    "eyebrow": "",
     "title": "The choice to heal can begin as soon as the next meal.",
     "lead": "Your healthiest, most vibrant life is within reach.",
     "text": "At Well Fed, we take a deeply individualized approach that integrates nutrition, lifestyle medicine, functional labs and targeted supplements to unlock your body’s unique path to wellness.",
-    "image": "/images/uploads/2026/12/smoothie-bowl.jpg",
+    "image": "/images/uploads/2026/12/halloumi-veggie-bowl.webp",
     "primaryCta": { "label": "Book a free discovery call", "href": "/contact/" },
     "secondaryCta": { "label": "Services & pricing", "href": "/a-homepage-section/" }
   },
@@ -14,9 +14,9 @@
   },
   "intro": {
     "title": "Meet Alexandra",
-    "text": "Registered Holistic Nutrition Practitioner, Certified Women's Health Coach, Certified Ayurvedic Health Coach and yoga instructor, with nearly a decade in holistic health. Alex supports clients with weight management, digestion, hormones, metabolic health, energy, athletic performance and their relationship with food.",
+    "text": "Founder and CEO of Well Fed, Alexandra Steel is a Registered Holistic Nutrition Practitioner (RHNP), with additional certificates in Women’s Health, Functional Lab Testing, Ayurvedic and Traditional Chinese Medicine. Her decade of experience in the holistic health space has equipped her with the skills and expertise to support clients with weight management, digestive and hormone health, energy, athletic performance and more.",
     "image": "/images/uploads/2026/01/me2.jpg",
-    "link": { "label": "Read Alex's story", "href": "/about/" }
+    "link": { "label": "Learn More", "href": "/about/" }
   },
   "role": {
     "title": "My Role…",

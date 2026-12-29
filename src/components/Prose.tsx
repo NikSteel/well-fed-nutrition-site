@@ -45,7 +45,7 @@ export function Prose({ html, ...rest }: { html: string } & BoxProps) {
         // GAIN membership seal: show as a badge, not a full-width photo.
         "& img[src$=\"/seal.png\"]": { width: "200px" },
         // Portrait on the About page: a third of the column with text wrapping; full width on mobile.
-        "& p:has(> img[src$=\"/me2.jpg\"])": {
+        "& p:has(> img[src$=\"/alexandra-steel-kitchen.webp\"])": {
           float: { md: "left" },
           width: { md: "33.333%" },
           marginTop: { md: "1.5em" },

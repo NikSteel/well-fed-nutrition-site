@@ -5,7 +5,7 @@ description: "Registered Holistic Nutrition Practitioner (RHNP), Certified Women
 
 #### Registered Holistic Nutrition Practitioner (RHNP), Certified Women’s Health Coach, Certified Ayurvedic Health Coach, Certified Yoga Instructor
 
-![Alexandra Steel in her kitchen, holding a mug](/images/uploads/2026/01/me2.jpg)
+![Alexandra Steel in her kitchen, holding a mug](/images/uploads/2026/12/alexandra-steel-kitchen.webp)
 
 Hi there! Thanks so much for visiting!
 

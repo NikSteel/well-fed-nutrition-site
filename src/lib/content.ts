@@ -78,10 +78,13 @@ function readDir(dir: string): string[] {
   return fs.readdirSync(dir).filter((f) => f.endsWith(".md"));
 }
 
+// Cache only for production builds, so markdown edits show up in `next dev` without a restart.
+const USE_CACHE = process.env.NODE_ENV === "production";
+
 let postsCache: Post[] | null = null;
 
 export function getPosts(): Post[] {
-  if (postsCache) return postsCache;
+  if (USE_CACHE && postsCache) return postsCache;
   const posts: Post[] = [];
   for (const file of readDir(POSTS_DIR)) {
     const raw = fs.readFileSync(path.join(POSTS_DIR, file), "utf8");
@@ -114,7 +117,7 @@ export function getPosts(): Post[] {
 let pagesCache: Page[] | null = null;
 
 export function getPages(): Page[] {
-  if (pagesCache) return pagesCache;
+  if (USE_CACHE && pagesCache) return pagesCache;
   const pages: Page[] = [];
   for (const file of readDir(PAGES_DIR)) {
     const slug = file.replace(/\.md$/, "").toLowerCase();

@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { Fraunces, Figtree } from "next/font/google";
+import { Lora, Figtree } from "next/font/google";
 import { Provider } from "@/components/Provider";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { site } from "@/lib/content";
 
-const heading = Fraunces({ subsets: ["latin"], variable: "--font-heading", display: "swap" });
+const heading = Lora({ subsets: ["latin"], variable: "--font-heading", display: "swap" });
 const body = Figtree({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 
 export const metadata: Metadata = {

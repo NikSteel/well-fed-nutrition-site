@@ -20,7 +20,7 @@ import { PostCard, type PostSummary } from "./PostCard";
 
 type L = { label: string; href: string };
 
-function CtaLink({ link, variant = "solid", palette = "gold" }: { link: L; variant?: "solid" | "outline" | "ghost"; palette?: string }) {
+function CtaLink({ link, variant = "solid", palette = "gold" }: { link: L; variant?: "solid" | "outline"; palette?: string }) {
   const external = /^https?:\/\//.test(link.href);
   return (
     <Button asChild colorPalette={palette} variant={variant} rounded="full" size="lg">
@@ -56,9 +56,11 @@ export function Hero({ hero }: { hero: Home["hero"] }) {
       <Container maxW="contentWide" py={{ base: "12", md: "20" }}>
         <Grid templateColumns={{ base: "1fr", md: "1.1fr 1fr" }} gap={{ base: "10", md: "14" }} alignItems="center">
           <Stack gap="6">
-            <Text fontSize="sm" fontWeight="600" color="gold.700" textTransform="uppercase" letterSpacing="0.1em">
-              {hero.eyebrow}
-            </Text>
+            {hero.eyebrow ? (
+              <Text fontSize="sm" fontWeight="600" color="gold.700" textTransform="uppercase" letterSpacing="0.1em">
+                {hero.eyebrow}
+              </Text>
+            ) : null}
             <Heading
               as="h1"
               fontFamily="heading"
@@ -108,12 +110,12 @@ export function Hero({ hero }: { hero: Home["hero"] }) {
   );
 }
 
-/** Heading beside body copy. Blank lines in `text` start a new paragraph. */
-export function TextSection({ section, tinted = false }: { section: { title: string; text: string }; tinted?: boolean }) {
+/** Heading beside body copy. Blank lines in `text` start a new paragraph. `compactTitle` shrinks the heading column to fit a short title. */
+export function TextSection({ section, tinted = false, compactTitle = false }: { section: { title: string; text: string }; tinted?: boolean; compactTitle?: boolean }) {
   return (
     <Box bg={tinted ? "sage.50" : undefined} borderBlockWidth={tinted ? "1px" : undefined} borderColor="sage.100">
       <Container maxW="contentWide" py={{ base: "12", md: "20" }}>
-        <Grid templateColumns={{ base: "1fr", md: "1fr 1.6fr" }} gap={{ base: "5", md: "14" }}>
+        <Grid templateColumns={{ base: "1fr", md: compactTitle ? "auto 1fr" : "1fr 1.6fr" }} gap={{ base: "5", md: "14" }}>
           <Heading as="h2" fontFamily="heading" fontWeight="500" fontSize={{ base: "3xl", md: "4xl" }} lineHeight="1.15" color="sage.900" letterSpacing="-0.02em">
             {section.title}
           </Heading>
@@ -145,7 +147,7 @@ export function Intro({ intro }: { intro: Home["intro"] }) {
             {intro.text}
           </Text>
           <Box>
-            <CtaLink link={intro.link} variant="ghost" palette="sage" />
+            <CtaLink link={intro.link} variant="outline" palette="sage" />
           </Box>
         </Stack>
       </Flex>
@@ -155,12 +157,12 @@ export function Intro({ intro }: { intro: Home["intro"] }) {
 
 export function Services({ services, link }: { services: Home["services"]; link?: L }) {
   return (
-    <Box bg="sage.50" borderBlockWidth="1px" borderColor="sage.100">
+    <Box>
       <Container maxW="contentWide" py={{ base: "14", md: "20" }}>
         <SectionHeading eyebrow="Work with me" title="Coaching that fits your life" />
         <SimpleGrid columns={{ base: 1, md: 3 }} gap="6">
           {services.map((s) => (
-            <Stack key={s.title} bg="white" p="7" rounded="2xl" borderWidth="1px" borderColor="sage.100" gap="3">
+            <Stack key={s.title} bg="sage.50" p="7" rounded="2xl" borderWidth="1px" borderColor="sage.100" gap="3">
               <Badge alignSelf="flex-start" colorPalette="gold" variant="subtle" rounded="full" px="3">
                 {s.price}
               </Badge>
@@ -172,7 +174,7 @@ export function Services({ services, link }: { services: Home["services"]; link?
           ))}
         </SimpleGrid>
         {link ? (
-          <Box mt="10">
+          <Box mt="10" textAlign="center">
             <CtaLink link={link} variant="outline" palette="sage" />
           </Box>
         ) : null}
@@ -188,7 +190,7 @@ export function LatestPosts({ posts }: { posts: PostSummary[] }) {
       <Flex justify="space-between" align="flex-end" flexWrap="wrap" gap="4">
         <SectionHeading eyebrow="From the blog" title="Recipes & real talk about food" />
         <Box mb="10">
-          <CtaLink link={{ label: "All posts", href: "/blog/" }} variant="ghost" palette="sage" />
+          <CtaLink link={{ label: "All posts", href: "/blog/" }} variant="outline" palette="sage" />
         </Box>
       </Flex>
       <SimpleGrid columns={{ base: 1, md: 3 }} gap="6">

@@ -12,7 +12,7 @@ export default function HomePage() {
       <Hero hero={home.hero} />
       <TextSection section={home.holistic} tinted />
       <Intro intro={home.intro} />
-      <TextSection section={home.role} />
+      <TextSection section={home.role} tinted compactTitle />
       <Services services={home.services} link={servicesLink ? { label: "See all services & pricing", href: servicesLink.href } : undefined} />
       <Testimonials items={home.testimonials} />
       <LatestPosts posts={latest} />

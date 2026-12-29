@@ -135,6 +135,6 @@ Tips:
 
 ## Customizing the design
 
-- Colours and fonts: `src/theme.ts` (sage / gold / oat palettes; Fraunces + Figtree from Google Fonts).
+- Colours and fonts: `src/theme.ts` (sage / gold / oat palettes; Lora + Figtree from Google Fonts).
 - Homepage layout: `src/components/HomeSections.tsx`.
 - Post and page layout: `src/components/Article.tsx`, `src/components/Prose.tsx`.
