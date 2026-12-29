@@ -24,19 +24,19 @@
   },
   "services": [
     {
-      "title": "Free discovery call",
+      "title": "Free Discovery Call",
       "price": "Free",
-      "description": "A 15-20 minute virtual chat about your goals, to see if coaching is a good fit."
+      "description": "A 15-20 minute virtual chat to assess your goals and see if we are a good fit to work together."
     },
     {
-      "title": "Introductory consult",
+      "title": "Introductory Consult",
       "price": "$89.99",
-      "description": "45 minutes, virtual or in person. Health history, goals and a written plan afterward."
+      "description": "45 minutes; virtual or in-person review of health history, including a diet and lifestyle assessment and personalized wellness plan."
     },
     {
-      "title": "Follow-up visit",
+      "title": "Follow-up Visit",
       "price": "$49.99",
-      "description": "Up to 30 minutes to review progress and adjust your plan."
+      "description": "30-minute review of test results, progress and adjustments as needed for your plan."
     }
   ],
   "testimonials": [
