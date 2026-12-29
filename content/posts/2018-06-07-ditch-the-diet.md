@@ -71,7 +71,7 @@ It’s crucial to start your day off with some healthy fats, which help us utili
 
 This is what I call a “magic” recipe – like that magic shirt that makes you look skinny even when you don’t feel skinny. It would also be a great alternative to replace that nightly bowl of ice cream!
 
-![](https://i0.wp.com/wellfednutrition.cawp-content/uploads/2018/06/unnamed-300x300.jpg?resize=300%2C300&ssl=1)
+![](/images/uploads/2018/06/unnamed-300x300.jpg)
 
 ½ avocado
 
