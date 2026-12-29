@@ -66,18 +66,13 @@ export function SiteFooter({ title, description, email, nav, social }: Props) {
           pt="6"
           borderTopWidth="1px"
           borderColor="sage.700"
-          justify="space-between"
-          gap="4"
-          direction={{ base: "column", md: "row" }}
+          justify="center"
+          textAlign="center"
           fontSize="xs"
           color="sage.300"
         >
           <Text>
             © {year} {title}. All rights reserved.
-          </Text>
-          <Text maxW="lg">
-            Content is for educational purposes and is not a substitute for advice from a qualified
-            healthcare provider.
           </Text>
         </Flex>
       </Container>
