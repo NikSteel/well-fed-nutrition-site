@@ -65,7 +65,25 @@ export function SiteHeader({ title, logo, nav }: Props) {
           <Link asChild _hover={{ textDecoration: "none" }}>
             <NextLink href="/">
               {logo ? (
-                <Image src={logo} alt={title} h="12" w="auto" rounded="md" />
+                // The logo is a JPG with a white background; a blurred white halo
+                // behind it feathers that edge into the translucent header.
+                <Box
+                  as="span"
+                  display="block"
+                  position="relative"
+                  isolation="isolate"
+                  _before={{
+                    content: '""',
+                    position: "absolute",
+                    inset: "-6px",
+                    zIndex: -1,
+                    bg: "white",
+                    filter: "blur(4px)",
+                    pointerEvents: "none",
+                  }}
+                >
+                  <Image src={logo} alt={title} h="12" w="auto" />
+                </Box>
               ) : (
                 <Text
                   fontFamily="heading"
