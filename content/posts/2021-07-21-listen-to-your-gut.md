@@ -5,7 +5,7 @@ excerpt: "It’s tough to imagine going from this – gorging myself on pasta, b
 image: "/images/uploads/2021/07/pasta.jpg"
 ---
 
-It’s tough to imagine going from this ![👆](https://mail.google.com/mail/e/1f446)– gorging myself on pasta, bread, and piles of fresh buffalo mozzarella in Italy – to repping the #lowcarb, #glutenfree & #dairyfree life. 
+It’s tough to imagine going from this 👆– gorging myself on pasta, bread, and piles of fresh buffalo mozzarella in Italy – to repping the #lowcarb, #glutenfree & #dairyfree life. 
 
 Once upon a time, I was known for having a stomach of steel. I loved South Korean street food, and my gut could handle just about anything short of a Guatemalan amoeba I once picked up in a jungle waterfall. 
 
@@ -17,7 +17,7 @@ To read more about that experience, and the specific techniques and protocols I 
 
 In order to heal, I had to remove any and all inflammatory foods from my diet, increase my protein intake, rebalance my gut flora, and most importantly, take serious inventory of my life and whether the path I was on was truly what was best for me. 
 
-It took time, and a lot of work (both physical and emotional), but I’m happy to report that I am finally back to my old self. I still avoid the most common allergens and irritants like gluten, dairy, and refined sugar, but I CAN eat them, on occasion, with little or no consequence. And silly as it may sound, this thrills me. ![🍝](https://mail.google.com/mail/e/1f35d)![🍷](https://mail.google.com/mail/e/1f377)
+It took time, and a lot of work (both physical and emotional), but I’m happy to report that I am finally back to my old self. I still avoid the most common allergens and irritants like gluten, dairy, and refined sugar, but I CAN eat them, on occasion, with little or no consequence. And silly as it may sound, this thrills me. 🍝🍷
 
 Even better, I am actually absorbing and reaping the full benefits of all of the nutrition and supplements I am consuming, which essentially means all of my symptoms have gone away.
 
