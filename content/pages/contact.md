@@ -17,8 +17,8 @@ description: "Appointment Request Alexandra Steel, RHNP E-mail: wellfedyqg@gmail
 
 #### Substack: [@wellfednutrition](https://substack.com/@wellfednutrition?utm_campaign=profile&utm_medium=profile-page)
 
-[![](/images/uploads/2026/06/Facebook_icon_2013.svg_.png)](https://www.facebook.com/wellfednutritioncoach)
+[![Facebook](/images/uploads/2026/06/Facebook_icon_2013.svg_.png)](https://www.facebook.com/wellfednutritioncoach)
 
-[![](/images/uploads/2026/06/Instagram_icon.png)](https://www.instagram.com/alexandra.lucier/)
+[![Instagram](/images/uploads/2026/06/Instagram_icon.png)](https://www.instagram.com/alexandra.lucier/)
 
-[![](/images/uploads/2026/01/images.png)](https://substack.com/@wellfednutrition?r=6jr02s&utm_campaign=profile&utm_medium=profile-page)
+[![Substack](/images/uploads/2026/01/images.png)](https://substack.com/@wellfednutrition?r=6jr02s&utm_campaign=profile&utm_medium=profile-page)

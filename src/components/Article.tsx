@@ -21,7 +21,7 @@ export function PostArticle({
 }) {
   return (
     <>
-      <Container as="article" maxW="3xl" py={{ base: "10", md: "16" }}>
+      <Container as="article" maxW="contentArticle" py={{ base: "10", md: "16" }}>
         <Stack gap="4" mb="10" textAlign="center" align="center">
           <Text fontSize="sm" fontWeight="600" color="gold.700" textTransform="uppercase" letterSpacing="0.1em">
             {dateLabel}
@@ -50,7 +50,7 @@ export function PostArticle({
       </Container>
       {related.length ? (
         <Box bg="sage.50" borderTopWidth="1px" borderColor="sage.100">
-          <Container maxW="6xl" py="14">
+          <Container maxW="contentWide" py="14">
             <Heading as="h2" fontFamily="heading" fontWeight="500" fontSize="3xl" color="sage.900" mb="8">
               Keep reading
             </Heading>
@@ -78,7 +78,7 @@ export function PageArticle({
   contact?: { action?: string; email?: string };
 }) {
   return (
-    <Container maxW={contact ? "5xl" : "3xl"} py={{ base: "10", md: "16" }}>
+    <Container maxW={contact ? "contentContact" : "contentArticle"} py={{ base: "10", md: "16" }}>
       <Heading
         as="h1"
         fontFamily="heading"
@@ -92,7 +92,15 @@ export function PageArticle({
       </Heading>
       {contact ? (
         <SimpleGrid columns={{ base: 1, md: 2 }} gap="10" alignItems="start">
-          <Prose html={html} />
+          {/* Linked images on the contact page are social icons: small, in one row. */}
+          <Box
+            css={{
+              "& p:has(> a > img)": { display: "inline-block", marginTop: "1.2em", marginInlineEnd: "4" },
+              "& a > img": { boxSize: "11", objectFit: "contain", borderRadius: "0" },
+            }}
+          >
+            <Prose html={html} />
+          </Box>
           <ContactForm action={contact.action} email={contact.email} />
         </SimpleGrid>
       ) : (

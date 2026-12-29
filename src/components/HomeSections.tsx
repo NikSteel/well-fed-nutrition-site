@@ -53,7 +53,7 @@ function SectionHeading({ eyebrow, title, align = "start" }: { eyebrow?: string;
 export function Hero({ hero }: { hero: Home["hero"] }) {
   return (
     <Box position="relative" overflow="hidden">
-      <Container maxW="6xl" py={{ base: "12", md: "20" }}>
+      <Container maxW="contentWide" py={{ base: "12", md: "20" }}>
         <Grid templateColumns={{ base: "1fr", md: "1.1fr 1fr" }} gap={{ base: "10", md: "14" }} alignItems="center">
           <Stack gap="6">
             <Text fontSize="sm" fontWeight="600" color="gold.700" textTransform="uppercase" letterSpacing="0.1em">
@@ -70,10 +70,10 @@ export function Hero({ hero }: { hero: Home["hero"] }) {
             >
               {hero.title}
             </Heading>
-            <Text fontFamily="heading" fontSize={{ base: "xl", md: "2xl" }} lineHeight="1.35" color="sage.700" maxW="xl">
+            <Text fontFamily="heading" fontSize={{ base: "xl", md: "2xl" }} lineHeight="1.35" color="sage.700" maxW="heroText">
               {hero.lead}
             </Text>
-            <Text fontSize="lg" color="inkMuted" maxW="xl">
+            <Text fontSize="lg" color="inkMuted" maxW="heroText">
               {hero.text}
             </Text>
             <HStack gap="3" flexWrap="wrap" pt="2">
@@ -112,7 +112,7 @@ export function Hero({ hero }: { hero: Home["hero"] }) {
 export function TextSection({ section, tinted = false }: { section: { title: string; text: string }; tinted?: boolean }) {
   return (
     <Box bg={tinted ? "sage.50" : undefined} borderBlockWidth={tinted ? "1px" : undefined} borderColor="sage.100">
-      <Container maxW="6xl" py={{ base: "12", md: "20" }}>
+      <Container maxW="contentWide" py={{ base: "12", md: "20" }}>
         <Grid templateColumns={{ base: "1fr", md: "1fr 1.6fr" }} gap={{ base: "5", md: "14" }}>
           <Heading as="h2" fontFamily="heading" fontWeight="500" fontSize={{ base: "3xl", md: "4xl" }} lineHeight="1.15" color="sage.900" letterSpacing="-0.02em">
             {section.title}
@@ -132,7 +132,7 @@ export function TextSection({ section, tinted = false }: { section: { title: str
 
 export function Intro({ intro }: { intro: Home["intro"] }) {
   return (
-    <Container maxW="6xl" py={{ base: "12", md: "16" }}>
+    <Container maxW="contentWide" py={{ base: "12", md: "16" }}>
       <Flex direction={{ base: "column", md: "row" }} gap={{ base: "8", md: "14" }} align="center">
         {intro.image ? (
           <Image src={intro.image} alt="Alexandra Steel" rounded="full" boxSize={{ base: "220px", md: "300px" }} objectFit="cover" flexShrink={0} borderWidth="6px" borderColor="white" shadow="md" />
@@ -156,7 +156,7 @@ export function Intro({ intro }: { intro: Home["intro"] }) {
 export function Services({ services, link }: { services: Home["services"]; link?: L }) {
   return (
     <Box bg="sage.50" borderBlockWidth="1px" borderColor="sage.100">
-      <Container maxW="6xl" py={{ base: "14", md: "20" }}>
+      <Container maxW="contentWide" py={{ base: "14", md: "20" }}>
         <SectionHeading eyebrow="Work with me" title="Coaching that fits your life" />
         <SimpleGrid columns={{ base: 1, md: 3 }} gap="6">
           {services.map((s) => (
@@ -184,7 +184,7 @@ export function Services({ services, link }: { services: Home["services"]; link?
 export function LatestPosts({ posts }: { posts: PostSummary[] }) {
   if (!posts.length) return null;
   return (
-    <Container maxW="6xl" py={{ base: "14", md: "20" }}>
+    <Container maxW="contentWide" py={{ base: "14", md: "20" }}>
       <Flex justify="space-between" align="flex-end" flexWrap="wrap" gap="4">
         <SectionHeading eyebrow="From the blog" title="Recipes & real talk about food" />
         <Box mb="10">
@@ -204,7 +204,7 @@ export function Testimonials({ items }: { items: Home["testimonials"] }) {
   if (!items.length) return null;
   return (
     <Box bg="sage.800" color="white">
-      <Container maxW="6xl" py={{ base: "14", md: "20" }}>
+      <Container maxW="contentWide" py={{ base: "14", md: "20" }}>
         <Text textAlign="center" fontSize="sm" fontWeight="600" color="gold.200" textTransform="uppercase" letterSpacing="0.1em" mb="10">
           Kind words from clients
         </Text>
@@ -230,7 +230,7 @@ export function Testimonials({ items }: { items: Home["testimonials"] }) {
 
 export function Promos({ cookbook, newsletter }: { cookbook: Home["cookbook"]; newsletter: Home["newsletter"] }) {
   return (
-    <Container maxW="6xl" py={{ base: "14", md: "20" }}>
+    <Container maxW="contentWide" py={{ base: "14", md: "20" }}>
       <SimpleGrid columns={{ base: 1, md: 2 }} gap="6">
         <Flex bg="gold.50" rounded="3xl" p={{ base: "7", md: "10" }} gap="6" align="center" direction={{ base: "column", sm: "row" }}>
           {cookbook.image ? (

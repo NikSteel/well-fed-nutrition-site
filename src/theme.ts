@@ -42,6 +42,14 @@ const config = defineConfig({
           300: { value: "#e2d4bb" },
         },
       },
+      // Max widths for page content. Change these to widen or narrow the whole site.
+      sizes: {
+        contentWide: { value: "86.4rem" }, // home, blog, header, footer
+        contentContact: { value: "76.8rem" },
+        contentArticle: { value: "57.6rem" }, // posts and pages
+        contentNarrow: { value: "50.4rem" }, // blog intro, 404
+        heroText: { value: "43.2rem" },
+      },
       fonts: {
         heading: { value: "var(--font-heading), Georgia, 'Times New Roman', serif" },
         body: { value: "var(--font-body), system-ui, -apple-system, 'Segoe UI', sans-serif" },

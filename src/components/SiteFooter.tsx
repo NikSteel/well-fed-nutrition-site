@@ -16,7 +16,7 @@ export function SiteFooter({ title, description, email, nav, social }: Props) {
   const year = new Date().getFullYear();
   return (
     <Box as="footer" bg="sage.900" color="sage.100" mt="24">
-      <Container maxW="6xl" py={{ base: "12", md: "16" }}>
+      <Container maxW="contentWide" py={{ base: "12", md: "16" }}>
         <SimpleGrid columns={{ base: 1, md: 3 }} gap="10">
           <Stack gap="3">
             <Text fontFamily="heading" fontSize="2xl" color="white">

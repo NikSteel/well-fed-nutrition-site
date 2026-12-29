@@ -1,12 +1,11 @@
 ---
 title: "Meet Alexandra"
 description: "Registered Holistic Nutrition Practitioner (RHNP), Certified Women’s Health Coach, Certified Ayurvedic Health Coach, Certified Yoga Instructor Hi there! Thanks so much for visiting! I’m Alexandra Stee"
-image: "/images/uploads/2022/12/profile.jpg"
 ---
 
 #### Registered Holistic Nutrition Practitioner (RHNP), Certified Women’s Health Coach, Certified Ayurvedic Health Coach, Certified Yoga Instructor
 
-![](/images/uploads/2026/01/me2.jpg)
+![Alexandra Steel in her kitchen, holding a mug](/images/uploads/2026/01/me2.jpg)
 
 Hi there! Thanks so much for visiting!
 
@@ -36,4 +35,4 @@ Let’s work together to find what works for YOU, so that you can begin to unloc
 
 Or visit my [**Services & Pricing**](/a-homepage-section/) page to explore all I have to offer.
 
-![](/images/uploads/2026/05/seal.png)
+![Global Association of Integrative Nutrition (GAIN) Approved Member 2026.27](/images/uploads/2026/05/seal.png)

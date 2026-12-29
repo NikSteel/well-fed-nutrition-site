@@ -60,7 +60,7 @@ export function SiteHeader({ title, logo, nav }: Props) {
       >
         Skip to content
       </Link>
-      <Container maxW="6xl" py="3">
+      <Container maxW="contentWide" py="3">
         <Flex align="center" justify="space-between" gap="6">
           <Link asChild _hover={{ textDecoration: "none" }}>
             <NextLink href="/" aria-label={`${title} home`}>

@@ -5,7 +5,7 @@ import { Button, Container, Heading, HStack, Text } from "@chakra-ui/react";
 
 export function NotFoundView() {
   return (
-    <Container maxW="2xl" py="24" textAlign="center">
+    <Container maxW="contentNarrow" py="24" textAlign="center">
       <Heading as="h1" fontFamily="heading" fontWeight="500" fontSize="5xl" color="sage.900" mb="4">
         Page not found
       </Heading>
