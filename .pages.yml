@@ -84,6 +84,7 @@ content:
         fields:
           - { name: eyebrow, label: Small heading, type: string }
           - { name: title, label: Headline, type: string }
+          - { name: lead, label: Highlighted line, type: string }
           - { name: text, label: Text, type: text }
           - { name: image, label: Image, type: image }
           - name: primaryCta
@@ -98,6 +99,18 @@ content:
             fields:
               - { name: label, type: string }
               - { name: href, label: Link, type: string }
+      - name: holistic
+        label: What is holistic nutrition
+        type: object
+        fields:
+          - { name: title, type: string }
+          - { name: text, label: Text (leave a blank line between paragraphs), type: text }
+      - name: role
+        label: My role
+        type: object
+        fields:
+          - { name: title, type: string }
+          - { name: text, label: Text (leave a blank line between paragraphs), type: text }
       - name: services
         label: Featured services
         type: object

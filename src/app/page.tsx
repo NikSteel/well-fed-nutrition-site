@@ -1,4 +1,4 @@
-import { Hero, Intro, LatestPosts, Promos, Services, Testimonials } from "@/components/HomeSections";
+import { Hero, Intro, LatestPosts, Promos, Services, Testimonials, TextSection } from "@/components/HomeSections";
 import { formatDate, getPosts, home, site } from "@/lib/content";
 
 export default function HomePage() {
@@ -10,8 +10,10 @@ export default function HomePage() {
   return (
     <>
       <Hero hero={home.hero} />
-      <Services services={home.services} link={servicesLink ? { label: "See all services & pricing", href: servicesLink.href } : undefined} />
+      <TextSection section={home.holistic} tinted />
       <Intro intro={home.intro} />
+      <TextSection section={home.role} />
+      <Services services={home.services} link={servicesLink ? { label: "See all services & pricing", href: servicesLink.href } : undefined} />
       <Testimonials items={home.testimonials} />
       <LatestPosts posts={latest} />
       <Promos cookbook={home.cookbook} newsletter={home.newsletter} />

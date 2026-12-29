@@ -63,14 +63,17 @@ export function Hero({ hero }: { hero: Home["hero"] }) {
               as="h1"
               fontFamily="heading"
               fontWeight="500"
-              fontSize={{ base: "4xl", md: "6xl" }}
+              fontSize={{ base: "4xl", md: "5xl" }}
               lineHeight="1.05"
               letterSpacing="-0.03em"
               color="sage.900"
             >
               {hero.title}
             </Heading>
-            <Text fontSize={{ base: "lg", md: "xl" }} color="inkMuted" maxW="xl">
+            <Text fontFamily="heading" fontSize={{ base: "xl", md: "2xl" }} lineHeight="1.35" color="sage.700" maxW="xl">
+              {hero.lead}
+            </Text>
+            <Text fontSize="lg" color="inkMuted" maxW="xl">
               {hero.text}
             </Text>
             <HStack gap="3" flexWrap="wrap" pt="2">
@@ -99,6 +102,28 @@ export function Hero({ hero }: { hero: Home["hero"] }) {
               />
             </Box>
           ) : null}
+        </Grid>
+      </Container>
+    </Box>
+  );
+}
+
+/** Heading beside body copy. Blank lines in `text` start a new paragraph. */
+export function TextSection({ section, tinted = false }: { section: { title: string; text: string }; tinted?: boolean }) {
+  return (
+    <Box bg={tinted ? "sage.50" : undefined} borderBlockWidth={tinted ? "1px" : undefined} borderColor="sage.100">
+      <Container maxW="6xl" py={{ base: "12", md: "20" }}>
+        <Grid templateColumns={{ base: "1fr", md: "1fr 1.6fr" }} gap={{ base: "5", md: "14" }}>
+          <Heading as="h2" fontFamily="heading" fontWeight="500" fontSize={{ base: "3xl", md: "4xl" }} lineHeight="1.15" color="sage.900" letterSpacing="-0.02em">
+            {section.title}
+          </Heading>
+          <Stack gap="5">
+            {section.text.split(/\n\s*\n/).map((paragraph, i) => (
+              <Text key={i} fontSize="lg" color="inkMuted">
+                {paragraph}
+              </Text>
+            ))}
+          </Stack>
         </Grid>
       </Container>
     </Box>

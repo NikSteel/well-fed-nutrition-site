@@ -1,17 +1,26 @@
 {
   "hero": {
     "eyebrow": "Holistic nutrition coaching with Alexandra Steel, RHNP",
-    "title": "Self-love comes before change.",
-    "text": "Personalized, evidence-informed nutrition coaching to help you find a way of eating that fits your body, your goals and your life.",
+    "title": "The choice to heal can begin as soon as the next meal.",
+    "lead": "Your healthiest, most vibrant life is within reach.",
+    "text": "At Well Fed, we take a deeply individualized approach that integrates nutrition, lifestyle medicine, functional labs and targeted supplements to unlock your body’s unique path to wellness.",
     "image": "/images/uploads/2026/01/cropped-banner.jpeg",
     "primaryCta": { "label": "Book a free discovery call", "href": "/contact/" },
     "secondaryCta": { "label": "Services & pricing", "href": "/a-homepage-section/" }
+  },
+  "holistic": {
+    "title": "What is Holistic Nutrition?",
+    "text": "Your health is more than just the food on your plate. Holistic nutrition takes a whole-body approach, honouring the connection between nutrition, lifestyle, stress, sleep, movement and overall wellbeing.\n\nWith a foundation of food as medicine, holistic nutrition recognizes that each person is biochemically unique, and addresses the root causes of imbalance through personalized, science-backed assessment and wellness plans."
   },
   "intro": {
     "title": "Meet Alexandra",
     "text": "Registered Holistic Nutrition Practitioner, Certified Women's Health Coach, Certified Ayurvedic Health Coach and yoga instructor, with nearly a decade in holistic health. Alex supports clients with weight management, digestion, hormones, metabolic health, energy, athletic performance and their relationship with food.",
     "image": "/images/uploads/2026/01/me2.jpg",
     "link": { "label": "Read Alex's story", "href": "/about/" }
+  },
+  "role": {
+    "title": "My Role…",
+    "text": "As your Registered Holistic Nutrition Practitioner (RHNP), I’m here to be your guide as you learn to build sustainable habits that support long-term wellness. My role is to evaluate, educate and empower you to achieve optimal health through personalized nutrition and lifestyle guidance.\n\nAs your partner in wellness, I’m one part of the team that includes your doctor and other licensed healthcare professionals, providing coaching and ongoing support that is intended to complement – not replace – medical care."
   },
   "services": [
     {
