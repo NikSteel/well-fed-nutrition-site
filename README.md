@@ -83,8 +83,6 @@ npm run dev        # http://localhost:3000
 npm run build      # writes the static site to ./out
 ```
 
-**Before going live, check the homepage testimonials in `content/home.json`.** The quotes there are shortened excerpts from the current site. Paste the full text from WordPress (or edit them later in Pages CMS).
-
 ## 2. Push to GitHub
 
 ```bash
