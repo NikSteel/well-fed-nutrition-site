@@ -6,7 +6,7 @@
   "email": "wellfedyqg@gmail.com",
   "contactFormAction": "",
   "nav": [
-    { "label": "Meet Alexandra", "href": "/about/" },
+    { "label": "About", "href": "/about/" },
     { "label": "Services & Pricing", "href": "/a-homepage-section/" },
     { "label": "Blog & Recipes", "href": "/blog/" },
     { "label": "The Well Fed Cookbook", "href": "/coming-soon/" },

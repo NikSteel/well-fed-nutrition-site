@@ -1,10 +1,6 @@
-meet alexandra to about in menu
-about well fed
 
-remove "well fed nutrition" from menu nav bar
 
-image needs to change (alex to provide
-)
+
 
 replace the copy for meet alexandra on home page (keep meet alexandra title) and change button to "learn more"
 

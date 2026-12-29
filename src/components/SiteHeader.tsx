@@ -63,11 +63,10 @@ export function SiteHeader({ title, logo, nav }: Props) {
       <Container maxW="contentWide" py="3">
         <Flex align="center" justify="space-between" gap="6">
           <Link asChild _hover={{ textDecoration: "none" }}>
-            <NextLink href="/" aria-label={`${title} home`}>
-              <HStack gap="3">
-                {logo ? (
-                  <Image src={logo} alt="" h="12" w="auto" rounded="md" />
-                ) : null}
+            <NextLink href="/">
+              {logo ? (
+                <Image src={logo} alt={title} h="12" w="auto" rounded="md" />
+              ) : (
                 <Text
                   fontFamily="heading"
                   fontSize={{ base: "xl", md: "2xl" }}
@@ -77,7 +76,7 @@ export function SiteHeader({ title, logo, nav }: Props) {
                 >
                   {title}
                 </Text>
-              </HStack>
+              )}
             </NextLink>
           </Link>
 

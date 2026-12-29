@@ -1,6 +1,6 @@
 ---
-title: "Meet Alexandra"
-description: "Registered Holistic Nutrition Practitioner (RHNP), Certified Women’s Health Coach, Certified Ayurvedic Health Coach, Certified Yoga Instructor Hi there! Thanks so much for visiting! I’m Alexandra Stee"
+title: "About Well Fed"
+description: "Registered Holistic Nutrition Practitioner (RHNP), Certified Women’s Health Coach, Certified Ayurvedic Health Coach, Certified Yoga Instructor"
 ---
 
 #### Registered Holistic Nutrition Practitioner (RHNP), Certified Women’s Health Coach, Certified Ayurvedic Health Coach, Certified Yoga Instructor
