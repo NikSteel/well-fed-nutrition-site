@@ -1,4 +1,4 @@
-import { Hero, Intro, LatestPosts, Promos, Services, Testimonials, TextSection } from "@/components/HomeSections";
+import { Hero, Intro, LatestPosts, Promos, Services, Testimonials, TextSection } from "@/components/HomePageSections";
 import { formatDate, getPosts, home, site } from "@/lib/content";
 
 export default function HomePage() {
