@@ -17,7 +17,6 @@ export const metadata: Metadata = {
   alternates: { types: { "application/rss+xml": "/feed.xml" } },
   // Crawling stays allowed in robots.txt so search engines can see this tag.
   robots: site.blockIndexing ? { index: false, follow: false } : undefined,
-  icons: site.logo ? { icon: site.logo } : undefined,
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
