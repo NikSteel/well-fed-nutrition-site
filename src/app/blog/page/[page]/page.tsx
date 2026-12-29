@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { BlogIndex } from "@/components/BlogIndex";
 import { formatDate, getPostsPage } from "@/lib/content";
+import { openGraph } from "@/lib/metadata";
 
 export const dynamicParams = false;
 
@@ -16,7 +17,9 @@ type Props = { params: Promise<{ page: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { page } = await params;
-  return { title: `Blog & Recipes, page ${page}`, alternates: { canonical: `/blog/page/${page}/` } };
+  const title = `Blog & Recipes, page ${page}`;
+  const href = `/blog/page/${page}/`;
+  return { title, alternates: { canonical: href }, openGraph: openGraph({ title, href }) };
 }
 
 export default async function BlogPagedPage({ params }: Props) {

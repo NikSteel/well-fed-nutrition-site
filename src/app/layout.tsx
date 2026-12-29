@@ -5,6 +5,7 @@ import { Provider } from "@/components/Provider";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { site } from "@/lib/content";
+import { openGraph } from "@/lib/metadata";
 
 const heading = Lora({ subsets: ["latin"], variable: "--font-heading", display: "swap" });
 const body = Figtree({ subsets: ["latin"], variable: "--font-body", display: "swap" });
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: site.title, template: `%s | ${site.title}` },
   description: site.description,
-  openGraph: { siteName: site.title, type: "website", locale: "en_CA" },
+  openGraph: openGraph({ title: site.title }),
   alternates: { types: { "application/rss+xml": "/feed.xml" } },
   // Crawling stays allowed in robots.txt so search engines can see this tag.
   robots: site.blockIndexing ? { index: false, follow: false } : undefined,

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PageArticle, PostArticle } from "@/components/Article";
 import { formatDate, getPages, getPosts, site } from "@/lib/content";
+import { openGraph } from "@/lib/metadata";
 
 // Serves both WordPress-style URLs:
 //   /about/                       -> content/pages/about.md
@@ -35,11 +36,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const { page } = found;
     return {
       title: page.title,
-      description: page.description,
+      description: page.description ?? site.description,
       alternates: { canonical: page.href },
       // Omit the key when unused: an undefined value would override the site-wide setting.
       ...(page.hidden && !site.blockIndexing ? { robots: { index: false, follow: true } } : {}),
-      openGraph: { title: page.title, images: page.image ? [page.image] : undefined },
+      openGraph: openGraph(page),
     };
   }
   const { post } = found;
@@ -47,13 +48,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: post.title,
     description: post.excerpt,
     alternates: { canonical: post.href },
-    openGraph: {
-      type: "article",
+    openGraph: openGraph({
       title: post.title,
       description: post.excerpt,
+      href: post.href,
+      image: post.image,
       publishedTime: post.date,
-      images: post.image ? [post.image] : undefined,
-    },
+    }),
   };
 }
 

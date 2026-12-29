@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import { Hero, Intro, LatestPosts, Promos, Services, Testimonials, TextSection } from "@/components/HomePageSections";
 import { formatDate, getPosts, home, site } from "@/lib/content";
+import { openGraph } from "@/lib/metadata";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+  openGraph: openGraph({ title: site.title, href: "/" }),
+};
 
 export default function HomePage() {
   const latest = getPosts()

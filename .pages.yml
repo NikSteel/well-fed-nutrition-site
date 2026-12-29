@@ -172,6 +172,10 @@ content:
       - { name: description, label: Site description, type: text }
       - { name: url, label: Site URL, type: string }
       - { name: logo, label: Logo, type: image }
+      - name: shareImage
+        label: Social sharing image
+        description: Shown when a link is shared on social media and the page has no image of its own. Use a JPG or PNG, ideally 1200 x 630.
+        type: image
       - { name: email, label: Contact email, type: string }
       - name: contactFormAction
         label: Contact form endpoint

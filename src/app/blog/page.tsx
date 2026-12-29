@@ -1,11 +1,16 @@
 import type { Metadata } from "next";
 import { BlogIndex } from "@/components/BlogIndex";
 import { formatDate, getPostsPage } from "@/lib/content";
+import { openGraph } from "@/lib/metadata";
+
+const title = "Blog & Recipes";
+const description = "Recipes, meal prep ideas and evidence-informed nutrition articles.";
 
 export const metadata: Metadata = {
-  title: "Blog & Recipes",
-  description: "Recipes, meal prep ideas and evidence-informed nutrition articles.",
+  title,
+  description,
   alternates: { canonical: "/blog/" },
+  openGraph: openGraph({ title, description, href: "/blog/" }),
 };
 
 export default function BlogPage() {
